@@ -1,2 +1,4 @@
-# Every change needs a review from one of these.
-*       @mrdoodles @MrDClaudeBot
+# Personal project: @mrdoodles is the only owner. Branch protection requires a
+# pull request but not a code-owner review, because GitHub never lets a PR
+# author approve their own PR.
+*       @mrdoodles
