@@ -108,7 +108,7 @@ jobs:
           mkdir dist
           archive="pathrc-${{ matrix.target }}.tar.gz"
           tar -czf "dist/$archive" -C "target/${{ matrix.target }}/release" pathrc \
-            -C "$GITHUB_WORKSPACE" LICENSE README.md
+            -C "$GITHUB_WORKSPACE" LICENSE NOTICE README.md
           (cd dist && shasum -a 256 "$archive" > "$archive.sha256")
           cat "dist/$archive.sha256"
 

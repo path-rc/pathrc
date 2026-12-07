@@ -7,7 +7,7 @@ homepage = "https://path-rc.com"
 readme = "README.md"
 keywords = ["pathrc", "cli", "utility", "linux", "mac"]
 categories = ["command-line-utilities"]
-license = "BSD-3"
+license = "Apache-2.0"
 edition = "2021"
 description = "Command line utility to provide per path configurations for aliases, environment variables and functions"
 

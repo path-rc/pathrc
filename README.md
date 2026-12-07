@@ -327,3 +327,7 @@ skipped, and the other files still load.
 | `PATHRC_DEBUG` | When set, `collate` reports each value it decrypts on stderr |
 
 Security reports: see [SECURITY.md](SECURITY.md).
+
+## Licence
+
+Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
