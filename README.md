@@ -1,12 +1,12 @@
 <p align="center">
-  <a href="https://path-rc.com"><img src="docs/assets/img/readme-banner.png" alt="path-rc" width="720"></a>
+  <a href="https://path-rc.github.io/pathrc/"><img src="docs/assets/img/readme-banner.png" alt="path-rc" width="720"></a>
 </p>
 
 # path-rc
 
 **Your shell, set up for the directory you're in.**
 
-[path-rc.com](https://path-rc.com) ·
+[Website](https://path-rc.github.io/pathrc/) ·
 [Install](#install) ·
 [Releases](https://github.com/path-rc/pathrc/releases)
 
@@ -31,7 +31,7 @@ The latest release for Linux (x86-64, arm64) or macOS (Intel, Apple Silicon),
 checked against its SHA-256 checksum and installed to `/usr/local/bin`:
 
 ```shell
-curl -fsSL https://path-rc.com/install.sh | sh
+curl -fsSL https://path-rc.github.io/pathrc/install.sh | sh
 ```
 
 `PATHRC_VERSION=v0.6.0` picks a release, and
