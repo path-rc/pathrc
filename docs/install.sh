@@ -1,7 +1,7 @@
 #!/bin/sh
 # Installs pathrc, the path-rc command, from its GitHub releases.
 #
-#   curl -fsSL https://path-rc.com/install.sh | sh
+#   curl -fsSL https://path-rc.github.io/pathrc/install.sh | sh
 #
 # PATHRC_VERSION       a release such as v0.3.0 (default: the latest)
 # PATHRC_INSTALL_DIR   where to put pathrc (default: /usr/local/bin)
